@@ -74,7 +74,7 @@ The analysis follows the **class of 2025**, matched to the same students' spring
 ├── README.md
 ├── analysis.ipynb        # Data preparation and analysis
 ├── merged_dataset.csv    # Cleaned dataset of 354 high schools
-└── presentation.pdf      # Project presentation slides
+└── early indicator presentation.pdf      # Project presentation slides
 ```
 
 ## Tools
