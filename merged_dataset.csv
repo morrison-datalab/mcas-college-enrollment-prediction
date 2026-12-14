@@ -1,0 +1,355 @@
+ORG_CODE,ORG_NAME,DIST_NAME,ela_me_pct,math_me_pct,LI_PCT,EL_PCT,SWD_PCT,HN_PCT,HS_GRAD_CNT,ATTEND_COLL_CNT,enroll_rate
+10505,Abington High,Abington,54.0,40.0,34.1,8.4,12.8,42.3,123,75.0,60.97560975609756
+50505,Agawam High,Agawam,63.0,49.0,35.1,2.6,17.5,44.9,227,156.0,68.72246696035242
+70505,Amesbury High,Amesbury,64.0,57.0,28.9,1.5,18.5,38.2,96,57.0,59.375
+70515,Amesbury Innovation High School,Amesbury,8.0,8.0,75.6,0.0,57.8,91.1,15,0.0,0.0
+90505,Andover High,Andover,73.0,75.0,12.6,1.0,17.3,26.0,403,318.0,78.90818858560795
+100505,Arlington High,Arlington,80.0,85.0,11.1,1.9,13.0,23.4,396,300.0,75.75757575757575
+140505,Ashland High,Ashland,77.0,76.0,23.2,6.8,15.5,34.8,205,158.0,77.07317073170732
+160505,Attleboro High,Attleboro,57.0,49.0,37.4,3.7,15.7,45.7,494,295.0,59.716599190283404
+170505,Auburn Senior High,Auburn,64.0,61.0,26.3,1.4,9.3,33.2,165,124.0,75.15151515151514
+180510,Avon Middle High School,Avon,74.0,38.0,46.7,7.7,20.4,59.8,57,37.0,64.91228070175438
+200505,Barnstable High,Barnstable,49.0,37.0,52.2,15.4,16.5,63.3,326,180.0,55.21472392638037
+230505,Bedford High,Bedford,86.0,80.0,10.3,1.1,14.0,22.8,217,173.0,79.72350230414746
+240505,Belchertown High,Belchertown,74.0,59.0,20.9,0.9,16.8,31.6,135,100.0,74.07407407407408
+250505,Bellingham High School,Bellingham,56.0,43.0,28.4,2.4,18.1,41.1,143,83.0,58.04195804195804
+260505,Belmont High,Belmont,87.0,87.0,11.0,2.5,9.4,21.9,349,257.0,73.63896848137536
+300505,Beverly High,Beverly,58.0,52.0,33.1,3.7,18.0,42.2,277,183.0,66.06498194945848
+310505,Billerica Memorial High School,Billerica,60.0,52.0,25.4,2.3,21.5,39.9,305,219.0,71.80327868852459
+350074,Dearborn STEM Academy,Boston,22.0,15.0,81.1,31.2,19.8,92.8,88,25.0,28.40909090909091
+350426,Henderson K-12 Inclusion School Upper,Boston,27.0,4.0,74.3,14.9,36.3,86.3,52,28.0,53.84615384615385
+350505,Brighton High School,Boston,9.0,3.0,81.2,55.8,23.9,95.9,136,27.0,19.852941176470587
+350507,Boston International High School & Newcomers Academy,Boston,6.0,6.0,85.8,94.7,5.3,100.0,102,33.0,32.35294117647059
+350515,Charlestown High School,Boston,34.0,19.0,81.4,40.7,33.2,94.4,188,41.0,21.808510638297875
+350522,Excel High School,Boston,23.0,26.0,83.4,25.8,30.0,92.4,98,27.0,27.55102040816326
+350525,Albert D Holland School of Technology,Boston,23.0,24.0,84.3,25.2,27.4,91.9,111,42.0,37.83783783783784
+350530,East Boston High School,Boston,37.0,29.0,76.1,44.7,21.9,91.4,280,84.0,30.0
+350535,English High School,Boston,27.0,16.0,83.1,33.6,22.9,91.2,147,41.0,27.89115646258503
+350537,Madison Park Technical Vocational High School,Boston,14.0,5.0,84.5,30.6,36.6,92.5,224,53.0,23.660714285714285
+350540,Fenway High School,Boston,24.0,33.0,76.7,25.2,22.8,85.1,68,37.0,54.41176470588235
+350541,Another Course To College,Boston,38.0,10.0,77.4,16.5,39.6,83.9,62,32.0,51.61290322580645
+350542,New Mission High School,Boston,48.0,37.0,70.7,21.8,17.9,81.6,119,70.0,58.82352941176471
+350545,Boston Latin Academy,Boston,90.0,88.0,44.3,1.8,4.2,50.4,264,205.0,77.65151515151516
+350546,Boston Arts Academy,Boston,57.0,33.0,64.4,7.7,19.2,75.7,107,62.0,57.943925233644855
+350549,Margarita Muniz Academy,Boston,19.0,4.0,87.6,49.7,13.4,95.2,72,29.0,40.27777777777778
+350558,Ruth Batson Academy,Boston,23.0,9.0,83.3,35.3,30.1,93.0,92,35.0,38.04347826086957
+350560,Boston Latin School,Boston,97.0,98.0,27.9,1.0,3.1,32.8,397,318.0,80.10075566750629
+350565,Quincy Upper School,Boston,27.0,28.0,71.5,18.3,19.6,86.8,62,42.0,67.74193548387096
+350575,O'Bryant School of Math & Science,Boston,89.0,81.0,59.7,2.6,4.9,66.6,275,187.0,68.0
+350581,Community Academy of Science and Health,Boston,26.0,15.0,84.7,23.6,44.1,93.7,106,35.0,33.0188679245283
+350655,Lyon High School,Boston,37.0,22.0,72.4,13.8,40.5,84.5,18,6.0,33.33333333333333
+350657,TechBoston Academy,Boston,28.0,8.0,83.2,20.3,23.3,91.2,133,61.0,45.86466165413533
+350690,Snowden International High School,Boston,40.0,21.0,79.0,19.2,23.5,87.3,93,54.0,58.06451612903226
+360505,Bourne High School,Bourne,56.0,32.0,29.3,1.4,18.5,39.6,78,52.0,66.66666666666666
+400505,Braintree High,Braintree,72.0,73.0,25.6,4.7,22.5,42.4,428,323.0,75.46728971962617
+440505,Brockton High,Brockton,34.0,17.0,68.7,26.6,15.8,78.6,886,364.0,41.08352144469526
+440705,Brockton Virtual Learning Academy,Brockton,36.0,30.0,76.3,11.0,24.9,84.4,17,7.0,41.17647058823529
+460505,Brookline High,Brookline,85.0,83.0,14.9,2.7,18.6,31.0,536,391.0,72.94776119402985
+480505,Burlington High,Burlington,73.0,64.0,16.7,6.7,12.1,29.3,234,164.0,70.08547008547008
+490506,Cambridge Rindge and Latin,Cambridge,67.0,61.0,38.0,3.9,19.9,48.0,501,304.0,60.67864271457086
+500505,Canton High,Canton,74.0,62.0,20.4,1.2,13.2,29.1,221,170.0,76.92307692307693
+520405,Carver Middle/High School,Carver,53.0,42.0,30.6,1.5,21.8,43.1,91,52.0,57.14285714285714
+560505,Chelmsford High,Chelmsford,78.0,67.0,15.6,1.4,13.8,27.9,335,258.0,77.01492537313432
+570505,Chelsea High,Chelsea,26.0,20.0,79.0,32.3,13.0,86.7,328,98.0,29.878048780487802
+610505,Chicopee High,Chicopee,36.0,22.0,71.2,6.8,18.4,75.9,213,105.0,49.29577464788733
+610510,Chicopee Comprehensive High School,Chicopee,54.0,45.0,52.2,2.9,13.3,56.9,277,141.0,50.90252707581227
+640505,Clinton Senior High,Clinton,35.0,25.0,53.5,13.5,20.3,63.5,116,64.0,55.172413793103445
+650505,Cohasset High School,Cohasset,90.0,86.0,8.8,0.0,13.2,19.3,99,83.0,83.83838383838383
+710505,Danvers High,Danvers,57.0,40.0,25.0,1.4,19.7,37.6,184,127.0,69.02173913043478
+720505,Dartmouth High,Dartmouth,65.0,58.0,27.6,0.8,15.1,36.8,231,169.0,73.16017316017316
+730505,Dedham High,Dedham,64.0,69.0,28.7,5.2,18.5,40.1,186,121.0,65.05376344086021
+770505,Douglas High School,Douglas,61.0,48.0,24.7,0.3,19.4,36.7,64,42.0,65.625
+790505,Dracut Senior High,Dracut,51.0,46.0,33.2,5.3,15.5,43.1,193,128.0,66.32124352331607
+820505,Duxbury High,Duxbury,88.0,86.0,6.8,0.3,12.8,18.1,217,174.0,80.18433179723502
+830505,East Bridgewater JR./SR. High School,East Bridgewater,48.0,36.0,25.7,1.0,18.3,37.3,117,66.0,56.41025641025641
+860505,Easthampton High,Easthampton,63.0,44.0,38.6,2.4,21.9,48.4,94,72.0,76.59574468085107
+870505,East Longmeadow High,East Longmeadow,66.0,50.0,26.2,0.5,17.4,37.0,172,130.0,75.5813953488372
+880505,Oliver Ames High,Easton,72.0,74.0,19.7,1.3,18.5,32.3,288,227.0,78.81944444444444
+930505,Everett High,Everett,35.0,24.0,69.6,27.5,14.4,79.0,538,186.0,34.572490706319705
+940505,Fairhaven High,Fairhaven,48.0,50.0,32.9,0.5,13.3,40.1,141,96.0,68.08510638297872
+950505,B M C Durfee High,Fall River,41.0,23.0,75.2,20.3,16.4,80.2,554,208.0,37.545126353790614
+960505,Falmouth High,Falmouth,70.0,54.0,36.0,4.6,20.5,46.5,184,126.0,68.47826086956522
+970505,Fitchburg High,Fitchburg,31.0,20.0,68.1,12.4,19.2,74.0,240,122.0,50.83333333333333
+970510,Goodrich Academy,Fitchburg,38.0,54.0,74.7,7.2,35.6,83.5,97,13.0,13.402061855670103
+990505,Foxborough High,Foxborough,66.0,69.0,21.3,1.5,17.3,34.2,194,140.0,72.16494845360825
+1000515,Framingham High School,Framingham,52.0,50.0,52.3,25.6,18.8,63.6,596,293.0,49.16107382550335
+1010505,Franklin High,Franklin,75.0,72.0,11.5,1.0,14.3,23.0,385,316.0,82.07792207792208
+1030505,Gardner High,Gardner,40.0,35.0,57.8,2.6,20.6,63.7,164,78.0,47.5609756097561
+1050505,Georgetown High School,Georgetown,55.0,45.0,17.4,2.3,18.1,30.8,63,38.0,60.317460317460316
+1070505,Gloucester High,Gloucester,45.0,38.0,45.6,9.1,29.2,60.0,177,78.0,44.06779661016949
+1100505,Grafton High School,Grafton,74.0,67.0,15.9,1.4,13.7,26.9,213,149.0,69.95305164319248
+1110505,Granby Jr Sr High School,Granby,63.0,37.0,34.4,3.9,20.3,45.0,52,37.0,71.15384615384616
+1140505,Greenfield High,Greenfield,44.0,33.0,60.8,6.2,21.1,65.4,82,40.0,48.78048780487805
+1170505,Hopkins Academy,Hadley,70.0,56.0,24.7,3.1,13.0,35.9,39,28.0,71.7948717948718
+1220505,Hanover High,Hanover,75.0,68.0,13.0,0.4,18.4,27.3,167,141.0,84.4311377245509
+1250505,The Bromfield High School,Harvard,92.0,81.0,6.6,1.6,8.8,15.2,80,60.0,75.0
+1270505,Smith Academy,Hatfield,83.0,83.0,13.5,0.0,24.8,33.1,18,13.0,72.22222222222221
+1280505,Haverhill High,Haverhill,41.0,33.0,55.2,10.0,21.7,63.5,516,143.0,27.71317829457364
+1280515,Gateway Academy,Haverhill,0.0,0.0,87.7,8.6,45.7,96.3,39,0.0,0.0
+1310505,Hingham High,Hingham,89.0,83.0,6.6,0.2,9.1,14.1,262,224.0,85.49618320610686
+1330505,Holbrook Middle High School,Holbrook,57.0,41.0,42.5,5.7,18.7,58.0,73,49.0,67.12328767123287
+1360505,Holliston High,Holliston,73.0,73.0,10.8,0.9,15.4,23.6,195,158.0,81.02564102564102
+1370505,Holyoke High,Holyoke,29.0,11.0,83.1,20.3,27.1,86.9,347,158.0,45.53314121037464
+1380505,Hopedale Jr Sr High,Hopedale,75.0,66.0,24.8,2.1,19.5,37.4,62,46.0,74.19354838709677
+1390505,Hopkinton High,Hopkinton,89.0,88.0,8.1,1.4,13.0,20.3,316,258.0,81.64556962025317
+1410505,Hudson High,Hudson,53.0,41.0,36.5,10.6,16.3,48.8,171,108.0,63.1578947368421
+1420505,Hull High,Hull,69.0,63.0,31.5,2.5,17.8,38.2,62,38.0,61.29032258064516
+1440505,Ipswich High,Ipswich,64.0,67.0,17.5,2.4,15.5,28.5,112,86.0,76.78571428571429
+1490515,Lawrence High School,Lawrence,21.0,16.0,82.0,38.9,16.3,90.4,771,165.0,21.40077821011673
+1500505,Lee Middle/High School,Lee,60.0,55.0,45.8,4.0,14.2,51.4,51,29.0,56.86274509803921
+1510505,Leicester High,Leicester,49.0,42.0,29.5,2.9,13.0,37.2,84,55.0,65.47619047619048
+1520505,Lenox Memorial High,Lenox,91.0,64.0,24.6,1.6,9.0,31.3,56,47.0,83.92857142857143
+1530505,Leominster High School,Leominster,49.0,38.0,48.6,10.7,15.2,57.0,260,165.0,63.46153846153846
+1530605,Center For Technical Education Innovation,Leominster,44.0,38.0,56.0,7.5,30.1,68.8,133,53.0,39.849624060150376
+1550505,Lexington High,Lexington,91.0,94.0,6.3,3.0,12.2,23.5,585,455.0,77.77777777777779
+1580505,Littleton High School,Littleton,78.0,73.0,10.6,0.8,12.1,21.5,122,104.0,85.24590163934425
+1590505,Longmeadow High,Longmeadow,77.0,76.0,10.8,0.3,18.0,25.9,225,185.0,82.22222222222221
+1600505,Lowell High,Lowell,42.0,29.0,68.4,25.6,14.4,77.7,768,413.0,53.776041666666664
+1600515,The Career Academy,Lowell,8.0,8.0,85.2,20.5,26.1,92.0,15,3.0,20.0
+1610505,Ludlow Senior High,Ludlow,62.0,51.0,31.9,2.8,16.4,40.0,179,120.0,67.0391061452514
+1620505,Lunenburg High,Lunenburg,62.0,65.0,23.2,0.9,9.8,29.5,98,60.0,61.224489795918366
+1630505,Classical High,Lynn,33.0,18.0,73.0,32.1,15.2,81.2,509,178.0,34.9705304518664
+1630510,Lynn English High,Lynn,28.0,15.0,73.1,36.6,12.6,82.0,580,187.0,32.241379310344826
+1630605,Lynn Vocational Technical Institute,Lynn,52.0,25.0,69.0,13.1,20.6,77.9,282,121.0,42.90780141843972
+1640505,Lynnfield High,Lynnfield,80.0,77.0,12.2,2.1,16.1,26.9,137,118.0,86.13138686131386
+1650505,Malden High,Malden,51.0,40.0,62.8,16.2,16.2,72.1,464,231.0,49.78448275862069
+1670505,Mansfield High,Mansfield,77.0,76.0,18.0,0.8,14.7,27.9,237,189.0,79.74683544303798
+1680505,Marblehead High,Marblehead,81.0,78.0,12.4,3.1,16.4,25.4,241,184.0,76.34854771784232
+1700505,Marlborough High,Marlborough,37.0,31.0,57.4,26.5,13.0,69.6,285,96.0,33.68421052631579
+1710505,Marshfield High,Marshfield,77.0,70.0,15.8,0.8,17.6,28.6,306,247.0,80.71895424836602
+1720505,Mashpee Middle-High School,Mashpee,79.0,53.0,37.1,2.3,14.4,42.9,106,80.0,75.47169811320755
+1740505,Maynard High,Maynard,59.0,50.0,24.1,5.7,17.4,35.8,76,59.0,77.63157894736842
+1750505,Medfield Senior High,Medfield,85.0,83.0,7.4,0.4,12.0,18.4,174,144.0,82.75862068965517
+1760505,Medford High,Medford,52.0,40.0,43.6,10.2,20.0,56.5,274,154.0,56.20437956204379
+1770505,Medway High,Medway,70.0,68.0,12.4,1.5,11.3,22.2,166,125.0,75.30120481927712
+1780505,Melrose High,Melrose,80.0,65.0,16.5,2.6,15.9,30.2,241,193.0,80.08298755186722
+1810505,Methuen High,Methuen,48.0,35.0,48.7,12.3,12.5,56.1,488,195.0,39.959016393442624
+1820505,Middleborough High,Middleborough,54.0,44.0,34.3,2.4,17.2,42.8,198,103.0,52.02020202020202
+1850505,Milford High,Milford,56.0,43.0,51.8,20.6,12.8,59.7,291,151.0,51.890034364261176
+1860505,Millbury Junior/Senior High,Millbury,51.0,40.0,36.6,4.5,22.3,49.6,119,73.0,61.34453781512605
+1870505,Millis High School,Millis,85.0,69.0,18.5,0.3,12.5,27.5,78,58.0,74.35897435897436
+1890505,Milton High,Milton,79.0,74.0,16.5,2.2,19.2,30.8,262,206.0,78.62595419847328
+1910505,Monson High School,Monson,68.0,52.0,41.0,0.7,22.0,50.5,25,17.0,68.0
+1970505,Nantucket High,Nantucket,61.0,49.0,32.1,12.8,15.9,51.2,153,92.0,60.130718954248366
+1980505,Natick High,Natick,80.0,74.0,13.0,2.4,19.0,29.3,373,305.0,81.76943699731903
+1990505,Needham High,Needham,84.0,90.0,7.7,1.2,17.3,24.1,408,347.0,85.04901960784314
+2010505,New Bedford High,New Bedford,26.0,15.0,79.3,28.4,18.2,85.6,644,168.0,26.08695652173913
+2010515,Whaling City Junior/Senior High School,New Bedford,7.0,33.0,91.9,18.5,31.9,94.8,59,3.0,5.084745762711865
+2040505,Newburyport High,Newburyport,72.0,71.0,11.6,2.4,18.8,26.1,197,131.0,66.49746192893402
+2070505,Newton North High,Newton,81.0,79.0,15.9,3.4,20.4,32.6,514,374.0,72.76264591439688
+2070510,Newton South High,Newton,83.0,86.0,11.8,2.7,17.3,30.8,464,337.0,72.62931034482759
+2090505,Drury High,North Adams,39.0,19.0,66.3,0.2,22.5,69.2,75,38.0,50.66666666666667
+2100505,Northampton High,Northampton,77.0,68.0,24.9,2.8,18.4,34.8,219,149.0,68.0365296803653
+2110505,North Andover High,North Andover,71.0,64.0,22.4,1.2,15.0,32.5,332,215.0,64.7590361445783
+2120505,North Attleboro High,North Attleborough,72.0,59.0,22.1,0.6,15.4,30.6,296,216.0,72.97297297297297
+2140505,Northbridge High,Northbridge,64.0,49.0,35.7,1.9,13.6,42.1,92,52.0,56.52173913043478
+2150505,North Brookfield High,North Brookfield,35.0,25.0,55.1,4.4,29.4,71.3,21,7.0,33.33333333333333
+2170505,North Reading High,North Reading,83.0,79.0,9.6,0.2,18.6,24.8,159,120.0,75.47169811320755
+2180505,Norton High,Norton,62.0,51.0,20.9,1.5,17.7,31.9,158,105.0,66.45569620253164
+2190505,Norwell High,Norwell,82.0,83.0,6.6,0.0,13.8,18.6,149,126.0,84.56375838926175
+2200505,Norwood High,Norwood,58.0,46.0,36.9,7.8,21.3,49.3,243,146.0,60.08230452674898
+2260505,Oxford High,Oxford,49.0,30.0,42.7,1.6,18.8,50.8,106,58.0,54.71698113207547
+2270505,Palmer High,Palmer,46.0,50.0,58.9,4.1,18.9,64.5,81,32.0,39.50617283950617
+2290510,Peabody Veterans Memorial High,Peabody,43.0,39.0,47.4,10.7,20.7,59.5,319,188.0,58.93416927899686
+2310505,Pembroke High School,Pembroke,75.0,65.0,18.7,0.7,14.6,28.5,170,133.0,78.23529411764706
+2360505,Pittsfield High,Pittsfield,49.0,26.0,55.3,6.1,25.0,62.5,155,100.0,64.51612903225806
+2360510,Taconic High,Pittsfield,36.0,22.0,62.7,4.8,20.6,69.0,191,102.0,53.403141361256544
+2390505,Plymouth North High,Plymouth,67.0,46.0,32.3,6.1,18.2,44.0,332,208.0,62.65060240963856
+2390515,Plymouth South High,Plymouth,61.0,44.0,24.0,0.2,22.8,38.4,241,139.0,57.676348547717836
+2430505,Quincy High,Quincy,55.0,46.0,53.7,10.2,21.4,64.3,395,215.0,54.43037974683544
+2430510,North Quincy High,Quincy,69.0,72.0,42.0,8.1,16.8,56.2,374,268.0,71.65775401069519
+2440505,Randolph High,Randolph,45.0,31.0,58.5,12.8,21.5,70.0,186,96.0,51.61290322580645
+2460505,Reading Memorial High,Reading,77.0,77.0,9.5,0.8,16.1,23.2,258,210.0,81.3953488372093
+2480505,Revere High,Revere,42.0,26.0,64.3,20.2,12.0,73.3,682,206.0,30.205278592375368
+2480520,CityLab Innovation High School,Revere,36.0,18.0,73.7,11.6,26.3,81.1,33,3.0,9.090909090909092
+2510505,Rockland Senior High,Rockland,56.0,50.0,44.8,7.3,14.2,52.1,121,67.0,55.371900826446286
+2520510,Rockport Middle High,Rockport,69.0,59.0,27.3,0.9,26.4,43.7,41,30.0,73.17073170731707
+2580505,Salem High,Salem,38.0,28.0,64.1,14.8,24.9,73.5,234,90.0,38.46153846153847
+2610505,Sandwich Middle High School,Sandwich,68.0,66.0,21.6,1.1,21.2,36.2,133,110.0,82.70676691729322
+2620505,Saugus High,Saugus,56.0,46.0,44.9,7.4,13.5,55.0,179,106.0,59.217877094972074
+2640505,Scituate High School,Scituate,74.0,69.0,14.4,0.0,15.6,26.2,197,157.0,79.69543147208121
+2650505,Seekonk High,Seekonk,75.0,56.0,19.1,0.9,16.5,30.2,149,103.0,69.12751677852349
+2660505,Sharon High,Sharon,80.0,77.0,13.9,1.5,14.0,26.2,265,211.0,79.62264150943396
+2710505,Shrewsbury High School,Shrewsbury,78.0,75.0,16.5,2.2,11.0,25.0,430,329.0,76.51162790697674
+2740505,Somerville High,Somerville,57.0,40.0,55.3,17.9,18.5,65.3,339,169.0,49.852507374631266
+2740510,Full Circle High School,Somerville,0.0,0.0,85.2,16.7,74.1,96.3,24,5.0,20.833333333333336
+2770515,Southbridge High School,Southbridge,19.0,10.0,80.5,23.0,19.9,86.4,95,24.0,25.263157894736842
+2780505,South Hadley High,South Hadley,44.0,46.0,32.4,4.4,21.8,45.6,124,85.0,68.54838709677419
+2810205,The Springfield Renaissance School an Expeditionary Learning School,Springfield,52.0,25.0,73.5,6.7,22.8,78.8,73,52.0,71.23287671232876
+2810320,John J Duggan Academy,Springfield,29.0,21.0,79.6,9.2,26.5,83.2,71,34.0,47.88732394366197
+2810475,Conservatory of the Arts,Springfield,30.0,12.0,86.3,8.7,27.6,89.8,42,14.0,33.33333333333333
+2810500,Springfield Central High,Springfield,32.0,14.0,80.0,14.5,19.4,83.8,440,166.0,37.72727272727273
+2810510,High School Of Commerce,Springfield,36.0,28.0,86.3,15.7,21.8,89.5,238,80.0,33.61344537815126
+2810530,Springfield High School of Science and Technology,Springfield,22.0,16.0,87.6,14.9,27.0,91.0,247,68.0,27.530364372469634
+2810620,Roger L. Putnam Vocational Technical Academy,Springfield,46.0,34.0,78.5,9.9,15.4,82.3,331,143.0,43.202416918429
+2810705,The Springfield Virtual School,Springfield,23.0,0.0,91.2,15.1,33.0,93.7,33,5.0,15.151515151515152
+2840505,Stoneham High,Stoneham,77.0,62.0,25.7,3.1,18.4,37.5,137,104.0,75.91240875912408
+2850505,Stoughton High,Stoughton,53.0,44.0,41.4,9.8,14.4,51.0,278,177.0,63.66906474820144
+2900510,Sutton High School,Sutton,60.0,55.0,18.7,1.4,6.0,22.8,96,66.0,68.75
+2910505,Swampscott High,Swampscott,58.0,56.0,21.7,3.0,19.3,35.3,159,123.0,77.35849056603774
+2920505,Joseph Case High,Swansea,61.0,55.0,28.7,0.6,13.2,35.4,124,82.0,66.12903225806451
+2930505,Taunton High,Taunton,45.0,34.0,54.1,6.3,18.2,60.2,462,256.0,55.41125541125541
+2950505,Tewksbury Memorial High,Tewksbury,72.0,65.0,20.2,0.8,12.2,29.1,168,138.0,82.14285714285714
+3010505,Tyngsborough High School,Tyngsborough,65.0,69.0,19.3,1.4,16.2,31.2,98,77.0,78.57142857142857
+3040505,Uxbridge High,Uxbridge,54.0,56.0,25.4,1.7,15.4,35.8,116,76.0,65.51724137931035
+3050505,Wakefield Memorial High,Wakefield,67.0,59.0,18.3,1.9,16.8,31.4,208,154.0,74.03846153846155
+3070505,Walpole High,Walpole,69.0,74.0,15.8,2.5,15.4,27.5,228,182.0,79.82456140350878
+3080505,Waltham Sr High,Waltham,48.0,40.0,51.4,20.2,16.2,62.1,408,199.0,48.77450980392157
+3090505,Ware Junior/Senior High School,Ware,45.0,35.0,56.1,1.6,20.5,61.2,78,30.0,38.46153846153847
+3100505,Wareham Senior High,Wareham,47.0,29.0,63.3,0.5,28.3,69.0,80,35.0,43.75
+3140505,Watertown High,Watertown,61.0,63.0,44.9,13.0,16.9,54.8,190,114.0,60.0
+3150505,Wayland High School,Wayland,88.0,85.0,7.3,0.4,19.4,25.5,214,176.0,82.2429906542056
+3160505,Bartlett High School,Webster,22.0,21.0,67.7,12.9,22.7,75.9,84,39.0,46.42857142857143
+3170505,Wellesley Sr High,Wellesley,87.0,90.0,8.3,0.7,15.5,22.2,324,259.0,79.93827160493827
+3210505,Westborough High,Westborough,88.0,87.0,13.8,4.2,11.1,24.2,318,264.0,83.01886792452831
+3220505,West Boylston Junior/Senior High,West Boylston,55.0,50.0,30.3,2.1,16.2,40.6,53,34.0,64.15094339622641
+3230505,West Bridgewater Junior/Senior,West Bridgewater,51.0,37.0,26.7,2.1,11.7,36.3,97,65.0,67.0103092783505
+3250505,Westfield High,Westfield,59.0,45.0,41.0,5.6,19.8,49.4,257,162.0,63.035019455252915
+3250605,Westfield Technical Academy,Westfield,43.0,30.0,45.7,2.8,24.9,58.9,134,47.0,35.07462686567165
+3260505,Westford Academy,Westford,88.0,82.0,6.6,0.7,12.5,18.5,367,321.0,87.46594005449592
+3300505,Weston High,Weston,88.0,84.0,6.9,1.4,22.8,28.5,169,135.0,79.88165680473372
+3310515,Westport Middle-High School,Westport,48.0,32.0,32.8,1.0,19.0,43.8,91,54.0,59.34065934065934
+3320505,West Springfield High,West Springfield,58.0,50.0,50.4,5.4,19.0,57.5,274,160.0,58.3941605839416
+3350505,Westwood High,Westwood,81.0,80.0,9.1,0.1,18.6,25.4,205,176.0,85.85365853658537
+3360505,Weymouth High School,Weymouth,60.0,43.0,39.6,6.1,22.0,51.2,441,247.0,56.00907029478458
+3420505,Wilmington High,Wilmington,76.0,63.0,12.0,0.3,12.2,20.7,141,105.0,74.46808510638297
+3430515,Murdock High School,Winchendon,43.0,32.0,54.4,1.9,15.2,60.5,52,22.0,42.30769230769231
+3440505,Winchester High School,Winchester,88.0,87.0,7.8,1.0,15.1,22.1,317,261.0,82.33438485804416
+3460505,Winthrop High School,Winthrop,69.0,52.0,39.1,4.7,14.3,48.1,151,95.0,62.913907284768214
+3470505,Woburn High,Woburn,58.0,43.0,36.7,8.7,15.1,47.3,333,218.0,65.46546546546547
+3480285,University Pk Campus School,Worcester,51.0,30.0,74.6,19.2,12.5,82.6,42,24.0,57.14285714285714
+3480350,Claremont Academy,Worcester,32.0,14.0,83.4,38.3,14.5,93.0,89,31.0,34.831460674157306
+3480503,Burncoat Senior High,Worcester,21.0,18.0,70.7,22.7,23.7,77.5,355,109.0,30.704225352112672
+3480512,Doherty Memorial High,Worcester,44.0,33.0,59.7,19.2,16.6,67.3,372,190.0,51.075268817204304
+3480515,North High,Worcester,24.0,10.0,82.1,33.4,22.1,89.6,343,109.0,31.778425655976676
+3480520,South High Community,Worcester,35.0,26.0,73.5,27.3,19.5,80.2,503,182.0,36.18290258449304
+3480605,Worcester Technical High,Worcester,56.0,47.0,64.5,8.1,15.7,71.7,377,217.0,57.55968169761273
+4060705,Smith Vocational and Agricultural High,Northampton-Smith Vocational Agricultural,31.0,37.0,40.1,4.2,39.9,62.7,140,34.0,24.285714285714285
+4100205,Excel Academy Charter School,Excel Academy Charter (District),59.0,37.0,65.2,11.9,17.6,77.5,155,88.0,56.774193548387096
+4110305,Boston Green Academy Horace Mann Charter School,Boston Green Academy Horace Mann Charter School (District),35.0,6.0,79.4,14.7,31.5,88.2,53,25.0,47.16981132075472
+4120530,Academy Of the Pacific Rim Charter Public School,Academy Of the Pacific Rim Charter Public (District),34.0,17.0,58.5,9.4,24.6,71.1,43,22.0,51.162790697674424
+4130505,Four Rivers Charter Public School,Four Rivers Charter Public (District),87.0,66.0,30.1,0.0,15.1,39.3,34,21.0,61.76470588235294
+4140305,Berkshire Arts and Technology Charter Public School,Berkshire Arts and Technology Charter Public (District),56.0,35.0,55.4,1.3,20.3,63.6,27,18.0,66.66666666666666
+4160305,Boston Preparatory Charter Public School,Boston Preparatory Charter Public (District),47.0,32.0,68.2,18.3,21.3,82.4,76,56.0,73.68421052631578
+4240505,Boston Day and Evening Academy Charter School,Boston Day and Evening Academy Charter (District),19.0,0.0,77.6,8.4,39.6,89.1,73,14.0,19.17808219178082
+4280305,Brooke Charter School,Brooke Charter School (District),70.0,60.0,63.3,7.1,13.4,72.0,98,76.0,77.55102040816327
+4290010,KIPP Academy Lynn Charter School,KIPP Academy Lynn Charter (District),60.0,41.0,66.7,14.1,10.5,76.2,124,94.0,75.80645161290323
+4300305,Advanced Math and Science Academy Charter School,Advanced Math and Science Academy Charter (District),86.0,91.0,16.0,1.4,6.8,26.0,125,105.0,84.0
+4350305,Innovation Academy Charter School,Innovation Academy Charter (District),73.0,63.0,27.9,1.4,23.5,45.0,93,72.0,77.41935483870968
+4360305,Community Charter School of Cambridge,Community Charter School of Cambridge (District),54.0,37.0,60.9,13.4,18.6,75.1,37,25.0,67.56756756756756
+4370505,City on a Hill Charter Public School,City on a Hill Charter Public School (District),19.0,9.0,77.6,25.1,19.1,87.4,37,15.0,40.54054054054054
+4380505,Codman Academy Charter Public School,Codman Academy Charter Public (District),24.0,14.0,78.0,10.4,22.6,84.2,33,18.0,54.54545454545454
+4410505,Springfield International Charter School,Springfield International Charter (District),53.0,38.0,62.2,9.6,17.1,71.8,105,67.0,63.8095238095238
+4440205,Neighborhood House Charter School,Neighborhood House Charter (District),40.0,30.0,61.6,10.7,24.4,75.6,57,35.0,61.40350877192983
+4450105,Abby Kelley Foster Charter Public School,Abby Kelley Foster Charter Public (District),72.0,49.0,58.9,18.0,11.7,70.7,76,60.0,78.94736842105263
+4460550,Foxborough Regional Charter School,Foxborough Regional Charter (District),51.0,35.0,41.8,6.9,9.3,51.6,84,60.0,71.42857142857143
+4490305,Boston Collegiate Charter School,Boston Collegiate Charter (District),54.0,34.0,44.1,5.4,19.6,60.0,78,57.0,73.07692307692307
+4520505,Edward M. Kennedy Academy for Health Careers: A Horace Mann Charter Public School,Edward M. Kennedy Academy for Health Careers: A Horace Mann Charter Public School (District),34.0,14.0,80.2,17.9,23.4,86.8,75,52.0,69.33333333333334
+4580505,Lowell Middlesex Academy Charter School,Lowell Middlesex Academy Charter (District),14.0,0.0,74.7,0.0,36.1,88.0,36,6.0,16.666666666666664
+4690505,Match Charter Public School,Match Charter Public School (District),58.0,49.0,75.3,17.5,20.8,83.7,54,34.0,62.96296296296296
+4700105,Mystic Valley Regional Charter School,Mystic Valley Regional Charter (District),85.0,81.0,29.2,2.0,10.1,39.6,73,62.0,84.93150684931507
+4740505,Sizer School: A North Central Charter Essential School,Sizer School: A North Central Charter Essential (District),46.0,30.0,50.3,2.6,27.3,61.3,36,20.0,55.55555555555556
+4780505,Francis W. Parker Charter Essential School,Francis W. Parker Charter Essential (District),84.0,66.0,10.6,0.0,18.0,26.0,56,40.0,71.42857142857143
+4790505,Pioneer Valley Performing Arts Charter Public School,Pioneer Valley Performing Arts Charter Public (District),66.0,46.0,39.0,0.5,22.3,48.7,65,40.0,61.53846153846154
+4830305,Rising Tide Charter Public School,Rising Tide Charter Public (District),63.0,48.0,22.9,0.9,24.0,41.3,53,36.0,67.9245283018868
+4840505,Roxbury Preparatory Charter School,Roxbury Preparatory Charter (District),23.0,22.0,78.2,19.0,18.5,87.3,102,63.0,61.76470588235294
+4850485,Salem Academy Charter School,Salem Academy Charter (District),79.0,41.0,50.1,3.7,17.8,59.7,65,47.0,72.3076923076923
+4870550,Prospect Hill Academy Charter School,Prospect Hill Academy Charter (District),53.0,32.0,60.7,17.9,15.0,74.2,57,46.0,80.7017543859649
+4880550,South Shore Charter Public School,South Shore Charter Public (District),52.0,36.0,29.7,8.7,20.0,52.4,76,45.0,59.210526315789465
+4890505,Sturgis Charter Public School,Sturgis Charter Public (District),89.0,76.0,23.0,1.2,14.9,35.1,196,161.0,82.14285714285714
+4910550,Atlantis Charter School,Atlantis Charter (District),40.0,24.0,61.4,17.2,15.1,71.0,76,40.0,52.63157894736842
+4940205,Pioneer Charter School of Science,Pioneer Charter School of Science (District),88.0,88.0,54.7,24.9,8.8,73.8,53,36.0,67.9245283018868
+4960305,Global Learning Charter Public School,Global Learning Charter Public (District),62.0,33.0,69.9,9.4,13.8,79.4,37,17.0,45.94594594594595
+4970205,Pioneer Valley Chinese Immersion Charter School,Pioneer Valley Chinese Immersion Charter (District),89.0,82.0,22.2,2.9,12.4,34.2,34,26.0,76.47058823529412
+4990305,Hampden Charter School of Science,Hampden Charter School of Science (District),71.0,58.0,60.7,4.6,10.6,65.9,111,79.0,71.17117117117117
+6000505,Acton-Boxborough Regional High,Acton-Boxborough,88.0,88.0,9.1,1.4,12.4,21.3,387,322.0,83.20413436692506
+6030505,Hoosac Valley High School,Hoosac Valley Regional,34.0,16.0,57.4,0.6,26.5,63.9,45,21.0,46.666666666666664
+6050505,Amherst Regional High,Amherst-Pelham,61.0,65.0,29.8,7.2,23.9,43.5,185,120.0,64.86486486486487
+6100505,Oakmont Regional High School,Ashburnham-Westminster,60.0,50.0,24.2,0.5,16.0,34.3,150,110.0,73.33333333333333
+6150505,Athol High,Athol-Royalston,39.0,28.0,63.4,2.7,24.5,70.5,105,41.0,39.04761904761905
+6160505,Ayer Shirley Regional High School,Ayer Shirley School District,72.0,49.0,27.4,2.0,14.7,37.1,116,82.0,70.6896551724138
+6180505,Monument Mt Regional High,Berkshire Hills,63.0,53.0,37.3,6.8,14.8,44.7,129,68.0,52.71317829457365
+6200505,Tahanto Regional High,Berlin-Boylston,88.0,71.0,16.9,2.5,14.0,28.3,59,46.0,77.96610169491525
+6220505,Blackstone Millville RHS,Blackstone-Millville,53.0,36.0,28.0,1.0,16.4,37.6,92,38.0,41.30434782608695
+6250505,Bridgewater-Raynham Regional,Bridgewater-Raynham,57.0,57.0,26.7,1.7,15.6,35.6,401,270.0,67.33167082294264
+6350505,Wahconah Regional High,Central Berkshire,53.0,52.0,34.0,1.0,12.4,40.2,114,74.0,64.91228070175438
+6400505,Concord Carlisle High,Concord-Carlisle,85.0,80.0,7.8,0.4,16.8,22.3,304,229.0,75.32894736842105
+6450505,Dennis-Yarmouth Regional High,Dennis-Yarmouth,49.0,46.0,53.7,10.8,17.8,63.2,174,114.0,65.51724137931035
+6500505,Dighton-Rehoboth Regional High School,Dighton-Rehoboth,68.0,55.0,23.4,0.4,16.0,33.2,160,115.0,71.875
+6550505,Dover-Sherborn Regional High,Dover-Sherborn,86.0,88.0,6.4,0.4,14.5,19.6,153,119.0,77.77777777777779
+6580505,Shepherd Hill Regional High,Dudley-Charlton Reg,51.0,51.0,29.8,1.0,12.8,36.2,196,124.0,63.26530612244898
+6600505,Nauset Regional High,Nauset,77.0,63.0,27.8,1.2,16.0,37.7,200,154.0,77.0
+6650505,Apponequet Regional High,Freetown-Lakeville,71.0,62.0,20.2,0.3,15.5,29.4,169,123.0,72.7810650887574
+6700505,Frontier Regional,Frontier,63.0,65.0,26.4,0.7,18.3,35.3,90,62.0,68.88888888888889
+6720505,Gateway Regional School,Gateway,50.0,52.0,43.6,0.0,25.2,52.8,30,8.0,26.666666666666668
+6730505,Groton Dunstable Regional,Groton-Dunstable,89.0,90.0,8.5,0.9,14.0,20.6,159,139.0,87.42138364779875
+6740505,Turners Fall High,Gill-Montague,39.0,37.0,55.2,3.6,24.2,61.9,43,13.0,30.23255813953488
+6750505,Hamilton-Wenham Regional High,Hamilton-Wenham,88.0,81.0,9.3,0.7,15.3,21.8,108,86.0,79.62962962962963
+6800505,Minnechaug Regional High,Hampden-Wilbraham,73.0,74.0,22.2,0.2,12.3,29.2,234,174.0,74.35897435897436
+6830505,Hampshire Regional High,Hampshire,71.0,56.0,21.3,1.8,23.0,36.9,96,70.0,72.91666666666666
+6900505,King Philip Regional High,King Philip,72.0,61.0,15.9,0.3,15.1,25.8,269,200.0,74.34944237918215
+6950505,Lincoln-Sudbury Regional High,Lincoln-Sudbury,80.0,83.0,8.2,0.2,20.6,26.1,382,321.0,84.03141361256544
+6980510,Manchester Essex Regional High School,Manchester Essex Regional,78.0,71.0,14.7,0.2,12.5,24.8,111,87.0,78.37837837837837
+7000505,Martha's Vineyard Regional High,Martha's Vineyard,69.0,55.0,40.2,14.5,18.9,56.1,194,110.0,56.70103092783505
+7050505,Masconomet Regional High School,Masconomet,80.0,80.0,8.3,0.2,16.4,22.4,213,164.0,76.99530516431925
+7100510,Nipmuc Regional High,Mendon-Upton,69.0,61.0,16.5,2.2,14.9,28.4,151,116.0,76.82119205298014
+7120515,Monomoy Regional High School,Monomoy Regional School District,62.0,62.0,32.6,2.6,14.1,41.6,153,117.0,76.47058823529412
+7150505,Mt Greylock Regional High,Mount Greylock,82.0,71.0,22.8,1.1,15.9,33.2,69,52.0,75.36231884057972
+7170505,Mohawk Trail Regional School,Mohawk Trail,51.0,54.0,44.3,0.4,28.8,57.2,37,22.0,59.45945945945946
+7200505,Narragansett Regional High,Narragansett,55.0,47.0,38.2,0.4,17.1,46.4,86,53.0,61.627906976744185
+7250505,Nashoba Regional,Nashoba,83.0,76.0,10.7,1.8,13.5,22.5,195,152.0,77.94871794871796
+7300505,Algonquin Regional High,Northboro-Southboro,89.0,87.0,12.0,2.3,15.8,26.2,290,236.0,81.37931034482759
+7350505,North Middlesex Regional,North Middlesex,69.0,48.0,24.1,1.4,24.6,40.6,191,135.0,70.68062827225131
+7400505,Old Rochester Regional High,Old Rochester,66.0,57.0,19.9,0.2,14.4,29.5,146,108.0,73.97260273972603
+7450505,Pentucket Regional Sr High,Pentucket,77.0,61.0,18.6,0.3,18.1,31.3,154,93.0,60.3896103896104
+7500505,Pioneer Valley Regional,Pioneer Valley,79.0,61.0,31.6,1.6,14.1,38.3,36,28.0,77.77777777777779
+7530505,Quabbin Regional High School,Quabbin,74.0,58.0,33.0,0.4,17.5,41.0,104,68.0,65.38461538461539
+7550505,Ralph C Mahar Regional,Ralph C Mahar,51.0,35.0,55.4,0.6,25.8,63.1,69,35.0,50.72463768115942
+7600505,Silver Lake Regional High,Silver Lake,66.0,56.0,24.6,1.4,15.6,35.3,250,185.0,74.0
+7630505,Somerset Berkley Regional High School,Somerset Berkley Regional School District,61.0,55.0,23.4,0.5,15.0,31.2,209,139.0,66.50717703349282
+7650505,Mt Everett Regional,Southern Berkshire,43.0,50.0,43.2,3.7,15.0,50.7,37,25.0,67.56756756756756
+7660505,Southwick Regional School,Southwick-Tolland-Granville Regional School District,57.0,49.0,30.2,1.6,17.4,39.7,81,59.0,72.8395061728395
+7670505,David Prouty High,Spencer-E Brookfield,41.0,28.0,51.3,3.9,16.0,58.0,60,29.0,48.333333333333336
+7700505,Tantasqua Regional Sr High,Tantasqua,72.0,74.0,23.9,1.2,8.6,28.5,156,115.0,73.71794871794873
+7700605,Tantasqua Regional Vocational,Tantasqua,36.0,44.0,30.3,1.3,17.0,41.2,122,44.0,36.0655737704918
+7730505,Triton Regional High School,Triton,59.0,59.0,30.0,0.9,18.9,41.1,144,87.0,60.416666666666664
+7750505,Wachusett Regional High,Wachusett,76.0,73.0,16.3,1.0,15.0,27.6,462,367.0,79.43722943722943
+7780505,Quaboag Regional High,Quaboag Regional,67.0,40.0,40.1,0.8,13.8,45.2,78,41.0,52.56410256410257
+7800505,Whitman Hanson Regional,Whitman-Hanson,60.0,49.0,29.6,3.9,16.7,40.1,249,170.0,68.27309236947792
+8010605,Assabet Valley Vocational High School,Assabet Valley Regional Vocational Technical,57.0,48.0,41.0,5.9,24.1,58.9,271,107.0,39.48339483394834
+8050605,Blackstone Valley,Blackstone Valley Regional Vocational Technical,80.0,62.0,15.0,0.5,12.5,25.0,314,197.0,62.738853503184714
+8060605,Blue Hills Regional Vocational Technical,Blue Hills Regional Vocational Technical,69.0,56.0,39.8,1.1,26.8,57.5,215,135.0,62.7906976744186
+8100605,Bristol-Plymouth Vocational Technical,Bristol-Plymouth Regional Vocational Technical,63.0,53.0,30.8,0.5,15.2,40.8,309,130.0,42.07119741100323
+8150605,Cape Cod Region Vocational Technical,Cape Cod Regional Vocational Technical,69.0,55.0,43.5,2.4,22.2,56.5,159,79.0,49.685534591194966
+8170505,Essex North Shore Agricultural and Technical School,Essex North Shore Agricultural and Technical School District,81.0,56.0,23.7,0.7,18.4,38.1,419,253.0,60.381861575178995
+8180605,Franklin County Technical,Franklin County Regional Vocational Technical,43.0,29.0,42.5,0.2,21.8,54.5,150,47.0,31.333333333333336
+8210605,Diman Regional Vocational Technical High,Greater Fall River Regional Vocational Technical,62.0,59.0,45.8,2.1,9.9,50.6,352,179.0,50.85227272727273
+8230605,Gr Lawrence Regional Vocational Technical,Greater Lawrence Regional Vocational Technical,51.0,28.0,66.7,9.3,12.1,74.5,424,151.0,35.613207547169814
+8250605,Gr New Bedford Vocational Technical,Greater New Bedford Regional Vocational Technical,55.0,50.0,50.0,4.9,11.3,57.6,501,253.0,50.49900199600798
+8280605,Gr Lowell Regional Vocational Technical,Greater Lowell Regional Vocational Technical,56.0,49.0,51.8,7.9,16.4,63.1,563,260.0,46.181172291296626
+8290605,Joseph P Keefe Technical High School,South Middlesex Regional Vocational Technical,50.0,30.0,57.4,16.2,32.9,74.5,202,83.0,41.089108910891085
+8300605,Minuteman Regional High,Minuteman Regional Vocational Technical,79.0,68.0,19.1,0.7,37.3,49.1,173,103.0,59.53757225433526
+8320605,Montachusett Regional Vocational Technical,Montachusett Regional Vocational Technical,66.0,58.0,39.7,0.5,16.2,49.8,344,169.0,49.127906976744185
+8510605,Charles McCann Vocational Technical,Northern Berkshire Regional Vocational Technical,42.0,27.0,43.0,0.0,14.9,48.8,132,50.0,37.878787878787875
+8520605,Nashoba Valley Technical High School,Nashoba Valley Regional Vocational Technical,53.0,42.0,31.2,0.1,32.5,53.2,172,73.0,42.44186046511628
+8530605,Northeast Metro Regional Vocational,Northeast Metropolitan Regional Vocational Technical,46.0,36.0,50.9,3.6,23.8,64.9,316,118.0,37.34177215189873
+8550605,Old Colony Regional Vocational Technical,Old Colony Regional Vocational Technical,54.0,45.0,26.2,0.0,21.0,39.4,131,69.0,52.67175572519084
+8600605,Pathfinder Vocational Technical,Pathfinder Regional Vocational Technical,35.0,24.0,41.9,0.5,24.1,55.0,139,38.0,27.33812949640288
+8710605,Shawsheen Valley Vocational Technical High School,Shawsheen Valley Regional Vocational Technical,68.0,53.0,22.1,0.3,25.5,40.6,320,154.0,48.125
+8720605,Southeastern Regional Vocational Technical,Southeastern Regional Vocational Technical,57.0,45.0,42.7,4.9,13.6,54.0,387,201.0,51.93798449612403
+8730605,South Shore Vocational Technical High,South Shore Regional Vocational Technical,66.0,52.0,29.2,0.2,27.3,48.7,161,66.0,40.993788819875775
+8760605,Bay Path Regional Vocational Technical High School,Southern Worcester County Regional Vocational School District,51.0,51.0,34.6,1.6,13.9,42.8,285,134.0,47.01754385964912
+8780605,Tri-County Regional Vocational Technical,Tri-County Regional Vocational Technical,65.0,45.0,23.6,0.2,31.9,47.4,221,91.0,41.17647058823529
+8790605,Upper Cape Cod Vocational Technical,Upper Cape Cod Regional Vocational Technical,56.0,41.0,40.8,0.4,25.1,55.4,181,70.0,38.67403314917127
+8850605,Whittier Regional Vocational,Whittier Regional Vocational Technical,59.0,41.0,38.9,0.9,17.3,50.5,307,76.0,24.7557003257329
+9100705,Bristol County Agricultural High,Bristol County Agricultural,65.0,45.0,30.4,0.0,15.7,41.3,148,83.0,56.08108108108109
+9150705,Norfolk County Agricultural,Norfolk County Agricultural,63.0,44.0,20.2,0.2,24.0,39.1,145,94.0,64.82758620689654
+35020405,Baystate Academy Charter Public School,Baystate Academy Charter Public School (District),39.0,18.0,84.3,8.5,22.1,88.8,39,26.0,66.66666666666666
+35030205,Collegiate Charter School of Lowell,Collegiate Charter School of Lowell (District),47.0,45.0,64.3,25.9,6.6,77.5,48,29.0,60.416666666666664
+35060505,Pioneer Charter School of Science II,Pioneer Charter School of Science II (District),72.0,72.0,45.0,21.0,11.3,63.6,43,35.0,81.3953488372093
+35090305,Argosy Collegiate Charter School,Argosy Collegiate Charter School (District),40.0,32.0,74.1,22.1,24.2,85.0,42,24.0,57.14285714285714
+35130305,New Heights Charter School of Brockton,New Heights Charter School of Brockton (District),51.0,23.0,55.7,18.4,11.2,69.8,105,85.0,80.95238095238095
+35140305,Libertas Academy Charter School,Libertas Academy Charter School (District),40.0,32.0,86.1,17.8,30.7,92.2,57,30.0,52.63157894736842
+35170505,Map Academy Charter School,Map Academy Charter School (District),24.0,4.0,63.7,0.4,52.2,80.9,59,9.0,15.254237288135593
+39010900,Greater Commonwealth Virtual School,Greater Commonwealth Virtual District,48.0,36.0,60.1,3.6,22.3,69.6,134,55.0,41.04477611940299
+39020900,"Massachusetts Connections Academy, Commonwealth Virtual School","Massachusetts Connections Academy, Commonwealth Virtual School",45.0,24.0,55.7,3.9,18.5,63.5,389,124.0,31.876606683804624
